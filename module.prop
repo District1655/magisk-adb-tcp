@@ -1,0 +1,6 @@
+id=adb_tcp_5555
+name=ADB over TCP (configurable)
+version=v1.2
+versionCode=3
+author=Doubao
+description=开机自动开 adb TCP 调试，默认55555；配置文件 /sdcard/Download/ADB/adb_tcp.conf 可改端口/开关/方案顺序；带监听自校验四级降级，适用方易通7862等安卓10车机
